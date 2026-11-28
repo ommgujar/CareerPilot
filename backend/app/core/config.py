@@ -10,8 +10,8 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
 
-    DATABASE_URL: str = "postgresql+asyncpg://careerpilot:careerpilot123@localhost:5432/careerpilot_db"
-    SYNC_DATABASE_URL: str = "postgresql://careerpilot:careerpilot123@localhost:5432/careerpilot_db"
+    DATABASE_URL: str = "sqlite+aiosqlite:///./careerpilot.db"
+    SYNC_DATABASE_URL: str = "sqlite:///./careerpilot.db"
 
     REDIS_URL: str = "redis://localhost:6379/0"
 
